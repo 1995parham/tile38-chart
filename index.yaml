@@ -3,6 +3,49 @@ entries:
   tile38:
   - annotations:
       artifacthub.io/changes: |
+        - kind: changed
+          description: Upgrade Tile38 to 1.39.0
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/images: |
+        - name: tile38
+          image: tile38/tile38:1.39.0
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Source (chart)
+          url: https://github.com/1995parham/tile38-chart
+        - name: Source (Tile38)
+          url: https://github.com/tidwall/tile38
+        - name: Documentation
+          url: https://tile38.com/
+    apiVersion: v2
+    appVersion: 1.39.0
+    created: "2026-12-10T01:51:14.160825416Z"
+    description: Ultra Fast Geospatial Database & Geofencing Server
+    digest: e6734dbe16dfa1524c558bfc0b3e619ea2e2b9e95623a55a783ed8a647165222
+    home: https://tile38.com/
+    icon: https://tile38.com/img/logo.svg
+    keywords:
+    - tile38
+    - geofencing
+    - geospatial
+    - database
+    - leader-follower
+    - replication
+    kubeVersion: '>=1.21.0-0'
+    maintainers:
+    - email: parham.alvani@gmail.com
+      name: 1995parham
+      url: https://github.com/1995parham
+    name: tile38
+    sources:
+    - https://github.com/tidwall/tile38
+    - https://github.com/1995parham/tile38-chart
+    type: application
+    urls:
+    - https://github.com/1995parham/tile38-chart/releases/download/tile38-0.6.2/tile38-0.6.2.tgz
+    version: 0.6.2
+  - annotations:
+      artifacthub.io/changes: |
         - kind: fixed
           description: Honor leader.rolloutStrategy (was unread due to typo)
         - kind: fixed
@@ -473,4 +516,4 @@ entries:
     urls:
     - https://github.com/1995parham/tile38-chart/releases/download/tile38-0.2.1/tile38-0.2.1.tgz
     version: 0.2.1
-generated: "2026-06-09T02:53:10.953173744Z"
+generated: "2026-12-10T01:51:14.160985106Z"
