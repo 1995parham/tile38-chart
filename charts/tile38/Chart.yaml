@@ -22,10 +22,10 @@ maintainers:
 type: application
 
 # Helm chart version (SemVer 2). Bump on every release.
-version: 0.6.1
+version: 0.6.2
 
 # Upstream Tile38 application version.
-appVersion: "1.38.0"
+appVersion: "1.39.0"
 
 # Minimum supported Kubernetes version. policy/v1 PodDisruptionBudget is GA at 1.21+.
 kubeVersion: ">=1.21.0-0"
@@ -42,34 +42,8 @@ annotations:
       url: https://tile38.com/
   artifacthub.io/images: |
     - name: tile38
-      image: tile38/tile38:1.38.0
+      image: tile38/tile38:1.39.0
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/changes: |
-    - kind: fixed
-      description: Honor leader.rolloutStrategy (was unread due to typo)
-    - kind: fixed
-      description: Render follower headless Service only when needed
-    - kind: fixed
-      description: Wrap networkPolicy.from inside an ingress rule
-    - kind: fixed
-      description: Geospatial helm test assertion now matches Tile38 GeoJSON output
-    - kind: added
-      description: PodDisruptionBudget for followers
-    - kind: added
-      description: Configurable liveness, readiness, and startup probes
-    - kind: added
-      description: Configurable init-container image
-    - kind: added
-      description: topologySpreadConstraints, priorityClassName, terminationGracePeriodSeconds, revisionHistoryLimit
-    - kind: added
-      description: Component-level scheduling and security overrides (leader.*, followers.*)
-    - kind: added
-      description: Secret-backed leaderauth via followers.config.existingSecret
-    - kind: added
-      description: app.kubernetes.io/component label for leader/follower
-    - kind: added
-      description: values.schema.json for client-side values validation
     - kind: changed
-      description: Hardened default securityContext (drop ALL caps, no privilege escalation, runAsNonRoot, RuntimeDefault seccomp)
-    - kind: changed
-      description: ConfigMap-driven pod restart on config change via checksum/config annotation
+      description: Upgrade Tile38 to 1.39.0
